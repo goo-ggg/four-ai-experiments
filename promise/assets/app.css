@@ -1,0 +1,2 @@
+:root{--bg:#22262b;--ink:#f4f3ee;--mut:#b0b5ba;--line:#4a5159;--card:#2d3238;--ac:#ffc81e;--acink:#1a1a1a}
+#est{margin-top:16px}.res{margin-top:22px}.big .mut{display:block}.big b{font-size:clamp(84px,29vw,150px);line-height:1;color:var(--ac)}#dots svg{width:100%;display:block}

@@ -1,0 +1,5 @@
+:root{--bg:#cfe8f7;--ink:#10304a;--mut:#3d5f79;--line:#8fb9d4;--card:#eaf6fd;--ac:#e2503f;--acink:#fff}
+#line{display:flex;overflow-x:auto;margin:18px -18px 0;padding:0 18px;scrollbar-width:none;background:linear-gradient(var(--ink),var(--ink)) 0 17px/100% 2.5px no-repeat}
+#line button{flex:0 0 92px;border:0;background:none;padding:6px 4px;cursor:pointer;font-size:14px;color:var(--mut)}#line svg{width:76px;display:block;margin:auto;transform-origin:50% 12px;transition:transform .25s}#line .g{fill:#fff;stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}#line [aria-pressed=true]{color:var(--ink);font-weight:700}#line [aria-pressed=true] .g{fill:var(--ac)}#line [aria-pressed=true] svg{transform:rotate(4deg)}
+.res{margin-top:16px}.res b{font-size:clamp(46px,14.5vw,80px);line-height:1.15;display:block}#bars svg{width:100%;display:block}.w{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0}
+.res{margin-top:22px}#line{margin-top:4px}
